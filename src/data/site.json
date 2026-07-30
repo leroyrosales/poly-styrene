@@ -344,6 +344,10 @@
     ],
     "people": [
         {
+            "name": "Elinor Rosales",
+            "site": "https://elinorerosales.com/"
+        },
+        {
             "name": "Charles Leverington",
             "site": "https://github.com/cleverington"
         },
@@ -410,6 +414,10 @@
         {
             "name": "Christopher Bloom",
             "site": "https://github.com/illepic"
+        },
+        {
+            "name": "Ryan Stankard",
+            "site": "https://ryanstankard.com/"
         }
     ],
     "socials":
