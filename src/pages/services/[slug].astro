@@ -1,0 +1,68 @@
+---
+import ServicePage from '../../layouts/ServicePage.astro';
+import ServiceClose from '../../components/ServiceClose.astro';
+import site from '../../data/site.json';
+
+export function getStaticPaths() {
+	return site.services.offerings.map((offering) => ({
+		params: { slug: offering.slug },
+		props: { offering },
+	}));
+}
+
+const { offering } = Astro.props;
+const { author, email } = site;
+const pageTitle = `${offering.title} | ${author}`;
+const description = `${offering.summary} ${offering.price}. ${offering.timeline}.`;
+---
+
+<ServicePage
+	title={pageTitle}
+	description={description}
+	canonicalPath={`/services/${offering.slug}`}
+>
+	<section class="border-2 border-black bg-dark-green px-12 py-24 text-white">
+		<p><a class="text-light-green hover:text-white" href="/services">All services</a></p>
+		<h1 class="pt-8">{offering.title}</h1>
+		<p class="max-w-prose text-3xl">{offering.summary}</p>
+		<div class="grid grid-cols-1 gap-6 pt-8 sm:grid-cols-2">
+			{offering.facts.map((fact) => (
+				<p>
+					<span class="block font-heading text-light-green">{fact.label}</span>
+					{fact.value}
+				</p>
+			))}
+		</div>
+		<p class="pt-8 text-3xl"><a class="text-light-green hover:text-white" href={`mailto:${email}`}>Email me about this</a></p>
+	</section>
+
+	<div class="grid grid-cols-1 lg:grid-cols-2">
+		<article class="card bg-mid-green text-white">
+			<h2>Who it's for</h2>
+			<p>{offering.who}</p>
+		</article>
+		<article class="card">
+			<h2>What's included</h2>
+			<ul>
+				{offering.included.map((item) => (
+					<li>{item}</li>
+				))}
+			</ul>
+		</article>
+	</div>
+
+	<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
+		<article class="card bg-mid-green text-white">
+			<h2>Questions</h2>
+			<p>Straight answers for this service.</p>
+		</article>
+		{offering.faqs.map((faq) => (
+			<article class="card">
+				<h3>{faq.question}</h3>
+				<p>{faq.answer}</p>
+			</article>
+		))}
+	</div>
+
+	<ServiceClose />
+</ServicePage>

@@ -1,0 +1,26 @@
+<button
+	type="button"
+	id="scroll-to-top"
+	class="fixed right-6 bottom-6 z-50 hidden border-2 border-black bg-black px-4 py-3 font-heading font-semibold text-white hover:text-light-green"
+>
+	Scroll to top
+</button>
+
+<script>
+	const button = document.getElementById('scroll-to-top');
+	if (button) {
+		const showAfter = 320;
+
+		const update = () => {
+			button.classList.toggle('hidden', window.scrollY <= showAfter);
+		};
+
+		button.addEventListener('click', () => {
+			const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+			window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+		});
+
+		window.addEventListener('scroll', update, { passive: true });
+		update();
+	}
+</script>

@@ -1,0 +1,12 @@
+---
+import site from '../data/site.json';
+
+const { email, services } = site;
+---
+
+<section class="border-2 border-black bg-black px-12 py-24 text-white md:py-36">
+	<h2>{services.closeTitle}</h2>
+	<p class="max-w-prose text-3xl">{services.closeBody}</p>
+	<p class="pt-8 text-3xl"><a class="text-light-green hover:text-white" href={`mailto:${email}`}>Email me</a></p>
+	<p class="pt-4 text-light-green">{services.location}</p>
+</section>

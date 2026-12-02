@@ -8,6 +8,7 @@ import People from '../components/People.astro';
 import Outro from '../components/Outro.astro';
 import Footer from "../components/Footer.astro";
 import Navbar from "../components/Navbar.astro";
+import ScrollToTop from "../components/ScrollToTop.astro";
 import Seo from "../components/Seo.astro";
 import site from "../data/site.json";
 const { author, title, intro, likes, url, metaDescription, socials } = site;
@@ -75,5 +76,6 @@ const personLd = {
 			<People />
 			<Footer />
 		</section>
+		<ScrollToTop />
 	</body>
 </html>

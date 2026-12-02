@@ -1,0 +1,92 @@
+---
+import ServicePage from '../../layouts/ServicePage.astro';
+import ServiceClose from '../../components/ServiceClose.astro';
+import site from '../../data/site.json';
+
+const { author, services, work } = site;
+const workByTitle = new Map(work.map((item) => [item.title, item.link]));
+const pageTitle = `${services.title} | ${author}`;
+---
+
+<ServicePage
+	title={pageTitle}
+	description={services.description}
+	canonicalPath="/services"
+>
+	<section class="border-2 border-black bg-dark-green px-12 py-24 text-white">
+		<h1>{services.title}</h1>
+		<p class="max-w-prose text-3xl">{services.intro}</p>
+		<p class="pt-8 text-light-green">{services.location}</p>
+	</section>
+
+	<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
+		<article class="card bg-mid-green text-white">
+			<h2>What I offer</h2>
+			<p>Pick a starting point. We'll shape the scope on a call.</p>
+		</article>
+		{services.offerings.map((offering) => (
+			<article class="card flex h-full flex-col">
+				<h3>{offering.title}</h3>
+				<p>{offering.summary}</p>
+				<p class="pt-4 font-heading text-2xl text-green">{offering.price}</p>
+				<p class="text-dark-green">{offering.timeline}</p>
+				<p class="mt-auto pt-6">
+					<a href={`/services/${offering.slug}`}>Learn more</a>
+				</p>
+			</article>
+		))}
+	</div>
+
+	<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
+		<article class="card bg-mid-green text-white">
+			<h2>Who I work with</h2>
+			<p>{services.location}</p>
+		</article>
+		{services.audiences.map((audience) => (
+			<article class="card">
+				<h3>{audience.title}</h3>
+				<p>{audience.description}</p>
+				<p class="pt-4">
+					Examples:{' '}
+					{audience.examples.map((name, index) => {
+						const href = workByTitle.get(name);
+						const label = href ? (
+							<a href={href} target="_blank" rel="noopener noreferrer">{name}</a>
+						) : (
+							name
+						);
+						return <span>{index > 0 && ', '}{label}</span>;
+					})}
+				</p>
+			</article>
+		))}
+	</div>
+
+	<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
+		<article class="card bg-mid-green text-white">
+			<h2>How a project works</h2>
+			<p>The same four steps, whether it's a new site or a redesign.</p>
+		</article>
+		{services.process.map((step) => (
+			<article class="card">
+				<h3>{step.title}</h3>
+				<p>{step.description}</p>
+			</article>
+		))}
+	</div>
+
+	<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3">
+		<article class="card bg-mid-green text-white">
+			<h2>Common questions</h2>
+			<p>Cost, timing, editing, and where I work.</p>
+		</article>
+		{services.faqs.map((faq) => (
+			<article class="card">
+				<h3>{faq.question}</h3>
+				<p>{faq.answer}</p>
+			</article>
+		))}
+	</div>
+
+	<ServiceClose />
+</ServicePage>

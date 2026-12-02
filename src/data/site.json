@@ -432,5 +432,348 @@
                 "title": "GitHub",
                 "icon": "github"
             }
+        ],
+    "services": {
+        "title": "Services",
+        "description": "Custom WordPress sites, redesigns, blocks, and ongoing support, with prices up front. Most new sites take 6-8 weeks.",
+        "intro": "Custom WordPress sites, redesigns, blocks, and ongoing support. Prices are up front. Most new sites take 6-8 weeks.",
+        "location": "Austin, Texas. I work with clients remotely.",
+        "closeTitle": "Not sure which service fits?",
+        "closeBody": "Send a note about the project. I reply within two business days.",
+        "audiences": [
+            {
+                "title": "Small businesses and founders",
+                "description": "A site that looks like you, loads fast, and that you can update yourself.",
+                "examples": ["Amity Worrel", "Taller de Harrington"]
+            },
+            {
+                "title": "Nonprofits and mission-driven groups",
+                "description": "Volunteer sign-ups, events, and donations, with payment plans that fit the budget.",
+                "examples": ["Women & Their Work", "Sacred Rest Stop"]
+            },
+            {
+                "title": "Institutions, agencies, and growing teams",
+                "description": "A WordPress developer for custom themes and block libraries, including shared setups across many sites.",
+                "examples": ["UT News", "National Academy of Construction"]
+            }
+        ],
+        "process": [
+            {
+                "title": "Free discovery call",
+                "description": "We talk about your goals, content, and timeline."
+            },
+            {
+                "title": "Plan and quote",
+                "description": "A clear scope and price, with a 40% deposit and the rest in biweekly payments."
+            },
+            {
+                "title": "Design and build",
+                "description": "Custom theme and blocks, with check-ins along the way."
+            },
+            {
+                "title": "Launch and training",
+                "description": "You learn to update it yourself, plus two weeks of support after launch."
+            }
+        ],
+        "faqs": [
+            {
+                "question": "How much does a website cost?",
+                "answer": "Most custom sites are $6,000–$30,000, depending on pages, blocks, and features. Redesigns start at $3,000."
+            },
+            {
+                "question": "How long does it take?",
+                "answer": "Most new sites take 3–6 weeks from the first call to launch."
+            },
+            {
+                "question": "Can I edit the site myself?",
+                "answer": "Yes. Every site comes with training, and custom blocks keep layouts from breaking."
+            },
+            {
+                "question": "Do you work with clients outside Austin?",
+                "answer": "Yes. I work remotely, and I can meet in person around Austin."
+            }
+        ],
+        "offerings": [
+            {
+                "slug": "custom-wordpress-websites",
+                "title": "Custom WordPress websites",
+                "summary": "A hand-built theme and blocks shaped around your brand and content.",
+                "price": "From $6,000",
+                "timeline": "6–8 weeks",
+                "who": "Small businesses, nonprofits, and founders who have outgrown a template, or who are starting fresh and want a site they can update themselves.",
+                "facts": [
+                    {"label": "Starting at", "value": "$6,000"},
+                    {"label": "Most sites", "value": "$6,000–$30,000"},
+                    {"label": "Timeline", "value": "6–8 weeks, from the first call to launch"},
+                    {"label": "Payment", "value": "50% deposit, then biweekly payments"}
+                ],
+                "included": [
+                    "Discovery and a site plan",
+                    "Custom theme in your brand",
+                    "Custom Gutenberg blocks",
+                    "Accessibility built in",
+                    "SEO and AI search basics",
+                    "Contact forms",
+                    "Testing on phones and browsers",
+                    "Training and 2 weeks of support"
+                ],
+                "faqs": [
+                    {
+                        "question": "How much does a custom website cost?",
+                        "answer": "Most sites start at $6,000. Larger sites with more templates, blocks, or features run up to $30,000. You get a fixed quote after we talk."
+                    },
+                    {
+                        "question": "How long does it take?",
+                        "answer": "Most new sites take 6–8 weeks from the first call to launch, depending on pages, features, and how quickly content comes together."
+                    },
+                    {
+                        "question": "Will I be able to edit it myself?",
+                        "answer": "Yes. Every site comes with training, and custom blocks let you add and change pages without breaking the layout."
+                    },
+                    {
+                        "question": "Who owns the website?",
+                        "answer": "You do. You own the site, the content, and the code from day one."
+                    },
+                    {
+                        "question": "Do you provide hosting?",
+                        "answer": "I can set up hosting for you, or work with the host you already have."
+                    },
+                    {
+                        "question": "What happens after launch?",
+                        "answer": "You get two weeks of support included. After that, monthly support covers updates, backups, and small improvements."
+                    }
+                ]
+            },
+            {
+                "slug": "wordpress-redesign",
+                "title": "WordPress redesigns",
+                "summary": "A faster site and an easier editor, keeping the content and search rankings you already earned.",
+                "price": "From $3,000",
+                "timeline": "6-8 weeks",
+                "who": "Businesses and nonprofits with a site that looks dated, loads slowly, or is hard to update, but already has content and search traffic worth keeping.",
+                "facts": [
+                    {"label": "Starting at", "value": "$3,000"},
+                    {"label": "Most redesigns", "value": "$3,000–$16,000"},
+                    {"label": "Timeline", "value": "6-8 weeks, depending on the size of the site"},
+                    {"label": "Payment", "value": "50% deposit, then biweekly payments"}
+                ],
+                "included": [
+                    "Review of the current site",
+                    "New design in your brand",
+                    "Content moved over and cleaned up",
+                    "Redirects so rankings stay put",
+                    "Faster load times",
+                    "Accessibility fixes",
+                    "Custom blocks for easier editing",
+                    "Training and 2 weeks of support"
+                ],
+                "faqs": [
+                    {
+                        "question": "Will I lose my Google rankings?",
+                        "answer": "I keep the important pages and URLs, and set up redirects for anything that moves, so search engines and visitors land in the right place."
+                    },
+                    {
+                        "question": "Do I have to rewrite my content?",
+                        "answer": "No. I move the existing content over and clean it up along the way. Help tightening the writing can be added if you want it."
+                    },
+                    {
+                        "question": "Can you redesign a site you didn't build?",
+                        "answer": "Yes. Most redesigns I do are for sites someone else built, on WordPress or another platform."
+                    },
+                    {
+                        "question": "What if my site isn't on WordPress?",
+                        "answer": "I can move it to WordPress from Squarespace, Wix, or another platform as part of the redesign."
+                    },
+                    {
+                        "question": "Will the site be down during the redesign?",
+                        "answer": "No. I build the new version on a private staging site. The current site stays live until launch day."
+                    },
+                    {
+                        "question": "What happens after launch?",
+                        "answer": "You get two weeks of support included, then the option of a monthly support plan."
+                    }
+                ]
+            },
+            {
+                "slug": "gutenberg-blocks",
+                "title": "Custom Gutenberg blocks",
+                "summary": "Reusable blocks your team can build pages with, without breaking the layout.",
+                "price": "From $800 / block",
+                "timeline": "1-2 weeks",
+                "who": "Teams who update their site often and are tired of page builders, broken layouts, or waiting on a developer. Also agencies that need a block library for one client or many sites.",
+                "facts": [
+                    {"label": "Starting at", "value": "$800 per block, depending on complexity"},
+                    {"label": "Timeline", "value": "1-2 weeks for a typical set of blocks"},
+                    {"label": "Works with", "value": "Your current site, on most modern WordPress themes"}
+                ],
+                "included": [
+                    "A block plan based on your content",
+                    "Designed to match your brand",
+                    "Editing that is simple for anyone on the team",
+                    "Layouts that stay intact when content changes",
+                    "Responsive on every screen",
+                    "Accessible markup and controls",
+                    "Fast, lightweight code",
+                    "Training and documentation"
+                ],
+                "faqs": [
+                    {
+                        "question": "What is a custom Gutenberg block?",
+                        "answer": "A piece of the WordPress editor made for your site, like a banner, a staff grid, or a call to action. Your team fills in the content, and the design stays consistent."
+                    },
+                    {
+                        "question": "Can you add blocks to my existing site?",
+                        "answer": "Yes. Custom blocks work with most modern WordPress themes, so you don't need a full redesign to get them."
+                    },
+                    {
+                        "question": "How many blocks do I need?",
+                        "answer": "Most sites need 6–12. We'll look at your pages and plan only the blocks you'll actually use."
+                    },
+                    {
+                        "question": "Why not use a page builder?",
+                        "answer": "Page builders add code that slows the site down and makes layouts easy to break. Custom blocks are lighter and built for your content."
+                    },
+                    {
+                        "question": "Do you build block libraries for agencies?",
+                        "answer": "Yes. I build shared block systems for agencies and for teams running many sites from one codebase, and I can work under your brand."
+                    }
+                ]
+            },
+            {
+                "slug": "wordpress-support",
+                "title": "Ongoing WordPress support",
+                "summary": "Updates, a backup before every update, fixes, and small improvements.",
+                "price": "From $560 / month",
+                "timeline": "Replies within 2 business days",
+                "who": "Owners and nonprofits who want the site looked after by someone who knows it, without hiring a developer full time.",
+                "facts": [
+                    {"label": "Starting at", "value": "$560 per month, including updates and support time"},
+                    {"label": "Response", "value": "Within 2 business days, sooner when something is urgent"},
+                    {"label": "Commitment", "value": "Month to month. Cancel anytime."}
+                ],
+                "included": [
+                    "Plugin, theme, and WordPress updates",
+                    "Backups before every update",
+                    "Security and uptime monitoring",
+                    "Speed checks",
+                    "Fixes when something breaks",
+                    "Small content and design changes",
+                    "A monthly report in plain language",
+                    "Priority help when you need it"
+                ],
+                "faqs": [
+                    {
+                        "question": "What does a support plan cover?",
+                        "answer": "Updates, backups, security checks, and monitoring every month, plus time for fixes and small changes like new text, photos, or a page section."
+                    },
+                    {
+                        "question": "Do you support sites you didn't build?",
+                        "answer": "Yes. I start with a review so I know how the site is built, and I flag anything that needs attention."
+                    },
+                    {
+                        "question": "What if something breaks?",
+                        "answer": "Tell me and I'll fix it, usually within two business days. Because I back up before every update, I can roll back quickly if needed."
+                    },
+                    {
+                        "question": "What if I need a bigger change?",
+                        "answer": "A new template or a custom block gets its own quote. Support clients get first priority on scheduling."
+                    },
+                    {
+                        "question": "Is there a contract?",
+                        "answer": "No. Plans are month to month, and you can cancel anytime."
+                    }
+                ]
+            },
+            {
+                "slug": "nonprofit-websites",
+                "title": "Nonprofit websites",
+                "summary": "Donations, volunteers, and events, with payment plans that fit the budget.",
+                "price": "Payment plans",
+                "timeline": "6-8 weeks",
+                "who": "Nonprofits, community groups, and mission-driven organizations that need a site for donations, volunteers, and events, and that staff can keep up to date.",
+                "facts": [
+                    {"label": "Pricing", "value": "Payment plans that spread the cost across the project"},
+                    {"label": "Timeline", "value": "3–6 weeks, from the first call to launch"},
+                    {"label": "Phasing", "value": "A larger build can follow a budget cycle or grant timeline"}
+                ],
+                "included": [
+                    "Donation forms and campaigns",
+                    "Volunteer sign-ups",
+                    "Events and registration",
+                    "Updates your staff and volunteers can make",
+                    "Accessibility built in",
+                    "Fast on any phone",
+                    "SEO and AI search basics",
+                    "Training and 2 weeks of support"
+                ],
+                "faqs": [
+                    {
+                        "question": "Do you offer nonprofit pricing?",
+                        "answer": "Yes. Registered nonprofits can pay over the life of the project, and a larger build can be phased to match a budget cycle or a grant timeline."
+                    },
+                    {
+                        "question": "Can people donate on the site?",
+                        "answer": "Yes. I set up donation forms with Stripe, PayPal, or the platform you already use, including recurring gifts."
+                    },
+                    {
+                        "question": "Can volunteers sign up online?",
+                        "answer": "Yes. Sign-ups can go to your inbox, a spreadsheet, or the volunteer tool you already use."
+                    },
+                    {
+                        "question": "Can our staff update the site?",
+                        "answer": "Yes. Custom blocks keep layouts intact, and training covers events, stories, and photos."
+                    },
+                    {
+                        "question": "Do you work with nonprofits outside Austin?",
+                        "answer": "Yes. I work remotely with organizations everywhere, and I can meet in person around Austin."
+                    }
+                ]
+            },
+            {
+                "slug": "accessibility",
+                "title": "Accessibility review",
+                "summary": "Find and fix the barriers that keep people from using your site.",
+                "price": "From $1,600",
+                "timeline": "2–3 weeks",
+                "who": "Businesses and nonprofits that want the site to work for more people, including visitors who use a keyboard or a screen reader.",
+                "facts": [
+                    {"label": "Review from", "value": "$1,600. Fixes are quoted after the review."},
+                    {"label": "Timeline", "value": "2–3 weeks for the review and report"},
+                    {"label": "Standard", "value": "WCAG 2.2 AA"}
+                ],
+                "included": [
+                    "Automated scan of key pages",
+                    "Hands-on keyboard testing",
+                    "Screen reader testing",
+                    "Color contrast and text size checks",
+                    "Forms, buttons, and menus reviewed",
+                    "Images, videos, and documents reviewed",
+                    "A plain-language report, ranked by priority",
+                    "Fixes, or a plan your team can follow"
+                ],
+                "faqs": [
+                    {
+                        "question": "What is website accessibility?",
+                        "answer": "Making sure people with disabilities can use the site, whether they use a screen reader, can't use a mouse, or need stronger contrast and larger text."
+                    },
+                    {
+                        "question": "What is WCAG?",
+                        "answer": "The Web Content Accessibility Guidelines, the standard I review against. Level AA of WCAG 2.2 is the bar most organizations use."
+                    },
+                    {
+                        "question": "Can an overlay fix this?",
+                        "answer": "No. Overlays don't repair the underlying code, and many screen reader users find them harder to use. Real fixes happen in the theme, the content, and the forms."
+                    },
+                    {
+                        "question": "Will this make the site legally compliant?",
+                        "answer": "A review and fixes reduce barriers. I'm not a lawyer, and I can't guarantee legal compliance. New content can introduce new issues, so accessibility stays ongoing."
+                    },
+                    {
+                        "question": "Do you fix the issues too?",
+                        "answer": "Yes. After the review I can make the fixes, or give your team a ranked list to work through."
+                    }
+                ]
+            }
         ]
+    }
 }
