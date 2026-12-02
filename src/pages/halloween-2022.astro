@@ -91,7 +91,7 @@ const pageDescription = "Seasonal Halloween page — Leroy Rosales.";
 
         <script is:inline>
             const container = document.querySelector(".container");
-            if (!container) return;
+            if (container) {
             container.addEventListener("mousemove", (e) => {
             const eyes = document.querySelectorAll(".eye");
             const ev = /** @type {MouseEvent} */ (e);
@@ -107,6 +107,7 @@ const pageDescription = "Seasonal Halloween page — Leroy Rosales.";
                 el.style.transform = `rotate(${rotationDegrees}deg)`;
             });
             });
+            }
         </script>
 	</body>
 </html>
