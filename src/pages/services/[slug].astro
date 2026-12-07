@@ -14,6 +14,7 @@ const { offering } = Astro.props;
 const { author, email } = site;
 const pageTitle = `${offering.title} | ${author}`;
 const description = `${offering.summary} ${offering.price}. ${offering.timeline}.`;
+const subject = encodeURIComponent(`Inquiry: ${offering.title}`);
 ---
 
 <ServicePage
@@ -33,7 +34,7 @@ const description = `${offering.summary} ${offering.price}. ${offering.timeline}
 				</p>
 			))}
 		</div>
-		<p class="pt-8 text-3xl"><a class="text-light-green hover:text-white" href={`mailto:${email}`}>Email me about this</a></p>
+		<p class="pt-8 text-3xl"><a class="text-light-green hover:text-white" href={`mailto:${email}?subject=${subject}`}>Email me about this</a></p>
 	</section>
 
 	<div class="grid grid-cols-1 lg:grid-cols-2">
